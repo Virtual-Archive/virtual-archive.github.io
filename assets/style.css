@@ -322,6 +322,27 @@ main {
   transform: translateY(-3px);
 }
 
+a.card {
+  color: var(--text);
+  text-decoration: none;
+}
+
+a.card:hover {
+  text-decoration: none;
+}
+
+.card-live {
+  border-color: rgba(125, 211, 252, 0.28);
+  background:
+    radial-gradient(120% 90% at 0% 0%, rgba(125, 211, 252, 0.12), transparent 58%),
+    linear-gradient(160deg, rgba(255, 255, 255, 0.04), transparent 46%),
+    var(--bg-soft);
+}
+
+.card-live:hover {
+  border-color: rgba(125, 211, 252, 0.55);
+}
+
 .card-top {
   display: flex;
   align-items: center;
@@ -390,6 +411,36 @@ main {
   border-radius: 50%;
   background: var(--violet);
   box-shadow: 0 0 8px rgba(167, 139, 250, 0.7);
+}
+
+.badge-live {
+  border-color: rgba(125, 211, 252, 0.32);
+  background: rgba(125, 211, 252, 0.08);
+  color: var(--accent);
+}
+
+.badge-live::before {
+  background: var(--accent);
+  box-shadow: 0 0 8px rgba(125, 211, 252, 0.75);
+}
+
+.card-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  align-self: flex-start;
+  margin-top: 12px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.card-cta span {
+  transition: transform 0.2s ease;
+}
+
+a.card:hover .card-cta span {
+  transform: translateX(3px);
 }
 
 /* About */
